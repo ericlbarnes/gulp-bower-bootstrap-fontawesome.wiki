@@ -37,18 +37,19 @@ This fixed it for me:
 
 2.1 Replace the gulp.task('css ... in the gulpfile.js for this one: 
 
-gulp.task('sass', function () {
-    return sass(config.sassPath + '/style.scss', { style: 'compressed',
-             loadPath: [
-                 './resources/sass',
-                 config.bowerDir + '/bootstrap-sass-official/assets/stylesheets',
-                 config.bowerDir + '/fontawesome/scss',
-             ]})
-        .on('error', function (err) {
-            console.error('Error!', err.message);
-        })
-        .pipe(gulp.dest('./public/css'));
-});
+`gulp.task('sass', function () {`
+    `return sass(config.sassPath + '/style.scss', { style: 'compressed',`
+             `loadPath: [`
+                 `'./resources/sass',`
+                 `config.bowerDir + '/bootstrap-sass-official/assets/stylesheets',`
+                 `config.bowerDir + '/fontawesome/scss',`
+             `]})`
+        `.on('error', function (err) {`
+            `console.error('Error!', err.message);`
+        `})`
+        `.pipe(gulp.dest('./public/css'));`
+`});`
+
 2.2 Replace the css task reference 
 
 `// Rerun the task when a file changes`

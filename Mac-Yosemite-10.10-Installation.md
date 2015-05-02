@@ -15,7 +15,10 @@ Installation from Scratch in Yosemite 10.10.
 
 4. Run gulp and it will pull in all dependencies and compile.
 
-Troubleshooting: 
+
+***
+
+**Troubleshooting: **
 
 1. If you get the following error: 
 

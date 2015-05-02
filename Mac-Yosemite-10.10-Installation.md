@@ -32,7 +32,7 @@ ReferenceError: ruby is not defined
 
 This fixed it for me: 
 
-2.1 Replace the golp.task('css ... for this one: 
+2.1 Replace the gulp.task('css ... for this one: 
 
 
 `gulp.task('sass', function () {`
